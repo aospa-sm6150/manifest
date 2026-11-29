@@ -21,6 +21,11 @@
   <include name="vendor.xml"/>
   <include name="wlan.xml" />
 
+  <!-- aospa-sm6150 -->
+  <remote  name="aospa-sm6150"
+           fetch="https://github.com"
+           revision="calcite" />
+
   <!-- AOSPA -->
   <remote  name="aospa"
            fetch=".."
